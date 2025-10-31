@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+pydantic
+python-dotenv
+tqdm
+requests
+joblib
+ipykernel
+streamlit

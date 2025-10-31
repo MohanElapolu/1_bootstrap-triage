@@ -1,0 +1,24 @@
+{"text":"I need a refund for an accidental upgrade I didn’t approve.","label":"billing"}
+{"text":"My invoice shows the wrong tax amount for July.","label":"billing"}
+{"text":"How do I change the card used for subscription renewals?","label":"billing"}
+{"text":"Why was I charged twice after updating my plan?","label":"billing"}
+{"text":"Please send me a copy of last quarter’s receipts.","label":"billing"}
+{"text":"The credit card on file expired—how do I update it?","label":"billing"}
+{"text":"Where can I download a VAT-compliant invoice?","label":"billing"}
+{"text":"I cancelled but I still got billed this cycle.","label":"billing"}
+{"text":"The app crashes when I try to export a report.","label":"bug"}
+{"text":"I keep seeing a 403 error after logging in.","label":"bug"}
+{"text":"Clicking 'Save' does nothing—no error, nothing saved.","label":"bug"}
+{"text":"Charts don’t render in Firefox; console shows TypeError.","label":"bug"}
+{"text":"The mobile app freezes on the splash screen.","label":"bug"}
+{"text":"Webhooks fail with 500 on our endpoint, worked yesterday.","label":"bug"}
+{"text":"Dark mode toggle resets on refresh—seems broken.","label":"bug"}
+{"text":"CSV import silently drops rows with emojis.","label":"bug"}
+{"text":"How do I invite teammates and set roles?","label":"how_to"}
+{"text":"Where do I find API tokens to integrate with Zapier?","label":"how_to"}
+{"text":"What are the steps to set up SSO with Okta?","label":"how_to"}
+{"text":"How can I export all data including attachments?","label":"how_to"}
+{"text":"How do I change my email and keep history?","label":"how_to"}
+{"text":"Where is the setting to enable two-factor auth?","label":"how_to"}
+{"text":"Can I schedule reports to run weekly? How?","label":"how_to"}
+{"text":"How do I switch from monthly to annual billing?","label":"how_to"}

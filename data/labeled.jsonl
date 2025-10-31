@@ -1,0 +1,3 @@
+{"text": "I was billed after cancellation—need help.", "label": "billing", "rationale": "zs score=0.915"}
+{"text": "The dashboard shows a blank page after I sign in.", "label": "bug", "rationale": "zs score=0.756"}
+{"text": "How to add another workspace owner?", "label": "how_to", "rationale": "zs score=0.594"}
